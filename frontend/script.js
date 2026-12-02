@@ -1,5 +1,5 @@
 // ====== CONFIG: change this to wherever your FastAPI runs ======
-const API_URL = "http://127.0.0.1:8000";
+const API_URL = "https://potato-project-1-yncr.onrender.com";
 // ================================================================
 
 const $ = (id) => document.getElementById(id);
