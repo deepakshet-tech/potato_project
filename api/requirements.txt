@@ -1,8 +1,14 @@
-tensorflow==2.5.0
+# API server and model inference
 fastapi
-uvicorn
+uvicorn[standard]
 python-multipart
-pillow
-tensorflow-serving-api==2.5.0
-matplotlib
+Pillow
 numpy
+tensorflow>=2.16,<3
+
+# Used by the TensorFlow Serving example in api/main-tf-serving.py
+requests
+
+# Notebook-based model training and exploration
+matplotlib
+jupyter

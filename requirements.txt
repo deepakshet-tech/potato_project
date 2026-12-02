@@ -1,0 +1,14 @@
+# API server and model inference
+fastapi
+uvicorn[standard]
+python-multipart
+Pillow
+numpy
+tensorflow>=2.16,<3
+
+# Used by the TensorFlow Serving example in api/main-tf-serving.py
+requests
+
+# Notebook-based model training and exploration
+matplotlib
+jupyter
