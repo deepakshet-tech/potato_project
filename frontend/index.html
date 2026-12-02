@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Potato Leaf Disease Detector</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="card">
+      <header>
+        <h1>🥔 Potato Leaf Disease Detector</h1>
+        <p class="sub">
+          Upload a potato leaf photo to check for Early Blight, Late Blight, or
+          a Healthy leaf.
+        </p>
+      </header>
+
+      <div
+        id="dropzone"
+        class="dropzone"
+        tabindex="0"
+        role="button"
+        aria-label="Upload leaf image"
+      >
+        <input type="file" id="fileInput" accept="image/*" hidden />
+        <div id="placeholder">
+          <div class="icon">📷</div>
+          <p><strong>Click to choose</strong> or drag &amp; drop an image</p>
+          <small>JPG, PNG — one leaf per photo works best</small>
+        </div>
+        <img id="preview" alt="Leaf preview" hidden />
+      </div>
+
+      <div class="actions">
+        <button id="predictBtn" disabled>Analyze Leaf</button>
+        <button id="clearBtn" class="secondary" hidden>Clear</button>
+      </div>
+
+      <div id="loader" class="loader" hidden>
+        <span class="spinner"></span> Analyzing…
+      </div>
+      <div id="error" class="error" hidden></div>
+
+      <section id="result" class="result" hidden>
+        <div class="result-head">
+          <span id="badge" class="badge"></span>
+          <span id="confidenceText" class="conf-text"></span>
+        </div>
+        <div class="bar"><div id="barFill" class="bar-fill"></div></div>
+        <p id="advice" class="advice"></p>
+      </section>
+
+      <footer>
+        <small
+          >API: <code id="apiLabel"></code> ·
+          <span id="status" class="status">checking…</span></small
+        >
+      </footer>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
